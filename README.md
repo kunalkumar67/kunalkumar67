@@ -6,7 +6,7 @@ Email Me 👉 ✉️ abhinavkumar0360@gmail.com For Collaboration/Project. 😊�
 
 - 🔭 **I'm currently working on: Backend - Python/Databases(MySQL/OracleDB)/Informatica Intelligent Cloud Services**
 - 🌱 **I'm currently learning: Devops/Data & AI/Informatica Intelligent Cloud Services**
-- 👯 **I'm looking to collaborate on: Data Analystics/BigData Projects**
+- 👯 **I'm looking to collaborate on: Data Analystics/Cloud-based Projects**
 - 💬 **Ask me about: Collaboration, Technology trends, Real-time optimised projects**
 - 😄 **Pronouns: He/Him**
 - ⚡ **Fun fact: I Love tech and tech loves me**
